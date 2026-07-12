@@ -1,4 +1,5 @@
 import java.util.ArrayList;
+import java.util.Scanner;
 
 public class StudentService {
 
@@ -32,12 +33,12 @@ public class StudentService {
         System.out.println("Student not found.");
     }
 
-
     public void deleteStudent(int id) {
 
-        for (Student student : students) {
-            if (student.getId() == id) {
-                students.remove(student);
+        for (int i = 0; i < students.size(); i++) {
+
+            if (students.get(i).getId() == id) {
+                students.remove(i);
                 System.out.println("Student deleted successfully!");
                 return;
             }
@@ -46,16 +47,36 @@ public class StudentService {
         System.out.println("Student not found.");
     }
 
-
-    public void updateStudent(int id, String name, int age, String course) {
+    public void updateStudent(int id, int choice, Scanner sc) {
 
         for (Student student : students) {
 
             if (student.getId() == id) {
 
-                student.setName(name);
-                student.setAge(age);
-                student.setCourse(course);
+                switch (choice) {
+
+                    case 1:
+                        System.out.print("Enter New Name: ");
+                        String newName = sc.nextLine();
+                        student.setName(newName);
+                        break;
+
+                    case 2:
+                        System.out.print("Enter New Age: ");
+                        int newAge = sc.nextInt();
+                        student.setAge(newAge);
+                        break;
+
+                    case 3:
+                        System.out.print("Enter New Course: ");
+                        String newCourse = sc.nextLine();
+                        student.setCourse(newCourse);
+                        break;
+
+                    default:
+                        System.out.println("Invalid choice!");
+                        return;
+                }
 
                 System.out.println("Student updated successfully!");
                 return;

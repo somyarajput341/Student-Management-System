@@ -65,21 +65,16 @@ public class Main {
                     System.out.print("Enter Student ID: ");
                     int updateId = sc.nextInt();
 
+                    System.out.println("\nWhat do you want to update?");
+                    System.out.println("1. Name");
+                    System.out.println("2. Age");
+                    System.out.println("3. Course");
+
+                    System.out.print("Enter choice: ");
+                    int updateChoice = sc.nextInt();
                     sc.nextLine();
 
-                    System.out.print("Enter New Name: ");
-                    String newName = sc.nextLine();
-
-                    System.out.print("Enter New Age: ");
-                    int newAge = sc.nextInt();
-
-                    sc.nextLine();
-
-                    System.out.print("Enter New Course: ");
-                    String newCourse = sc.nextLine();
-
-
-                    service.updateStudent(updateId, newName, newAge, newCourse);
+                    service.updateStudent(updateId, updateChoice, sc);
                     break;
 
 
