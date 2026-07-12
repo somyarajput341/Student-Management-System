@@ -6,6 +6,15 @@ public class StudentService {
     private ArrayList<Student> students = new ArrayList<>();
 
     public void addStudent(Student student) {
+
+        for (Student s : students) {
+
+            if (s.getId() == student.getId()) {
+                System.out.println("Student ID already exists!");
+                return;
+            }
+        }
+
         students.add(student);
         System.out.println("Student added successfully!");
     }
