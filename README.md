@@ -44,7 +44,7 @@ Student-Management-System/
 1. Clone this repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/Student-Management-System.git
+git clone https://github.com/somyarajput341/Student-Management-System.git
 ```
 
 2. Open the project in your preferred Java IDE.
