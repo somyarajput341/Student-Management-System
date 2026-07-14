@@ -39,6 +39,28 @@ Student-Management-System/
 
 ---
 
+## 🚀 Changelog
+
+### Version 1.0
+- Initial Student Management System
+- Add, View, Search, Update, and Delete student records
+- Menu-driven console application
+- Implemented using Java and ArrayList
+
+### Version 1.1
+- Added duplicate Student ID validation
+- Prevents insertion of duplicate student records
+
+### Version 1.2
+- Introduced Object-Oriented Programming concepts:
+    - Inheritance (`Student` extends `Person`)
+    - Abstract Class (`Person`)
+    - Method Overriding (`displayDetails()`)
+    - Method Overloading (`searchStudent(int)` and `searchStudent(String)`)
+    - Runtime Polymorphism using upcasting
+
+---
+
 ## ⚙️ How to Run
 
 1. Clone this repository
