@@ -8,7 +8,6 @@ public class StudentService {
     public void addStudent(Student student) {
 
         for (Student s : students) {
-
             if (s.getId() == student.getId()) {
                 System.out.println("Student ID already exists!");
                 return;
@@ -20,21 +19,44 @@ public class StudentService {
     }
 
     public void viewStudents() {
+
         if (students.isEmpty()) {
             System.out.println("No students found.");
             return;
         }
 
         for (Student student : students) {
-            student.displayStudent();
+
+            Person person = student;   // Upcasting (Polymorphism)
+            person.displayDetails();
         }
     }
 
+    // Method Overloading
     public void searchStudent(int id) {
 
         for (Student student : students) {
+
             if (student.getId() == id) {
-                student.displayStudent();
+
+                Person person = student;
+                person.displayDetails();
+                return;
+            }
+        }
+
+        System.out.println("Student not found.");
+    }
+
+    // Overloaded Method
+    public void searchStudent(String name) {
+
+        for (Student student : students) {
+
+            if (student.getName().equalsIgnoreCase(name)) {
+
+                Person person = student;
+                person.displayDetails();
                 return;
             }
         }
@@ -47,6 +69,7 @@ public class StudentService {
         for (int i = 0; i < students.size(); i++) {
 
             if (students.get(i).getId() == id) {
+
                 students.remove(i);
                 System.out.println("Student deleted successfully!");
                 return;
@@ -77,6 +100,7 @@ public class StudentService {
                         break;
 
                     case 3:
+                        sc.nextLine();
                         System.out.print("Enter New Course: ");
                         String newCourse = sc.nextLine();
                         student.setCourse(newCourse);
