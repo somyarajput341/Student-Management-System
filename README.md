@@ -28,11 +28,14 @@ A simple **Java console-based Student Management System** that allows users to m
 ## 📂 Project Structure
 
 ```
-Student-Management-System/
+StudentManagementSystem/
 │
-├── Main.java
-├── Student.java
-├── StudentService.java
+├── src/
+│   ├── Main.java
+│   ├── Person.java
+│   ├── Student.java
+│   └── StudentService.java
+│
 ├── README.md
 └── .gitignore
 ```
